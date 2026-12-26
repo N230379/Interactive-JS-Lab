@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,42 +6,280 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campus Canteen Ordering System</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-    <h1>Campus Canteen Ordering System</h1>
-    <!-- Module 1: JavaScript Variables and Scope -->
+<header class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">FRESH • DELICIOUS • MADE FOR YOU</p>
+        <h1>Campus Canteen</h1>
+        <p>Your favourite food, just a click away.</p>
+        <a href="#menu" class="hero-link">Explore Our Menu</a>
+    </div>
+</header>
 
+<nav>
+    <a href="#home">Home</a>
+    <a href="#variables">Variables</a>
+    <a href="#functions">Functions</a>
+    <a href="#events">Events</a>
+    <a href="#triggers">Event Triggers</a>
+    <a href="#popups">Popup Boxes</a>
+    <a href="#menu">Food Menu</a>
+</nav>
+
+<main>
+
+<section id="home" class="intro">
+    <p class="eyebrow">WELCOME TO OUR CANTEEN</p>
+    <h2>Good Food, Good Mood!</h2>
+    <p>Enjoy delicious food and explore JavaScript concepts through our interactive canteen ordering system.</p>
+</section>
+
+<!-- MODULE 1 -->
 <section id="variables">
-
+    <p class="eyebrow">MODULE 01</p>
     <h2>JavaScript Variables & Scope</h2>
+    <p>Understand how JavaScript stores data using var, let and const.</p>
 
-    <p>
-        Learn how JavaScript variables work and understand
-        different types of scope.
-    </p>
-
-    <div class="variable-container">
-
+    <div class="content-card">
         <h3>Variables in JavaScript</h3>
-
         <ul>
-            <li>var - Function scoped variable</li>
-            <li>let - Block scoped variable</li>
-            <li>const - Block scoped constant</li>
+            <li><strong>var</strong> – Function scoped variable</li>
+            <li><strong>let</strong> – Block scoped variable</li>
+            <li><strong>const</strong> – Block scoped constant</li>
         </ul>
-
-        <button id="exploreBtn">
-            Explore Variable Scope
-        </button>
+        <button id="exploreBtn">Explore Variable Scope</button>
         <div id="scopeOutput"></div>
+    </div>
+</section>
 
+<!-- MODULE 2 -->
+<section id="functions">
+    <p class="eyebrow">MODULE 02</p>
+    <h2>JavaScript Functions</h2>
+    <p>Learn different ways to create and execute functions.</p>
+
+    <div class="demo-grid">
+        <div class="content-card">
+            <h3>Function Declaration</h3>
+            <button id="declarationBtn">Execute Function</button>
+            <p id="declarationOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>Function Expression</h3>
+            <button id="expressionBtn">Execute Function</button>
+            <p id="expressionOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>Arrow Function</h3>
+            <button id="arrowBtn">Execute Function</button>
+            <p id="arrowOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>Anonymous Function</h3>
+            <button id="anonymousBtn">Execute Function</button>
+            <p id="anonymousOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>IIFE</h3>
+            <p id="iifeOutput"></p>
+        </div>
+    </div>
+</section>
+
+<!-- MODULE 3 -->
+<section id="events">
+    <p class="eyebrow">MODULE 03</p>
+    <h2>JavaScript Events</h2>
+    <p>Explore mouse, keyboard, form and window events.</p>
+
+    <div class="content-card">
+        <h3>Mouse Events</h3>
+        <div id="mouseArea" class="event-area">
+            Click, double-click or move your mouse here!
+        </div>
+        <p id="mouseOutput"></p>
+        <button id="mouseTestBtn">Test Mouse Events</button>
+    </div>
+
+    <div class="content-card">
+        <h3>Keyboard Events</h3>
+        <input type="text" id="keyboardInput" placeholder="Type something here">
+        <p id="keyboardOutput">Keyboard output appears here.</p>
+        <button id="keyboardTestBtn">Keyboard Events</button>
+    </div>
+
+    <div class="content-card">
+        <h3>Form Events</h3>
+        <form id="eventForm">
+            <label for="eventName">Your Name</label>
+            <input type="text" id="eventName" required>
+            <button type="submit">Submit Form</button>
+        </form>
+        <p id="formOutput"></p>
+    </div>
+
+    <div class="content-card">
+        <h3>Search Food Items</h3>
+        <input type="text" id="searchInput" placeholder="Search your favourite food">
+        <p id="searchOutput"></p>
+    </div>
+
+    <div class="content-card">
+        <h3>Window and Document Events</h3>
+        <p id="windowOutput">Resize or scroll the page to test events.</p>
+    </div>
+</section>
+
+<!-- MODULE 4 -->
+<section id="triggers">
+    <p class="eyebrow">MODULE 04</p>
+    <h2>Event Triggers & Handling</h2>
+
+    <div class="demo-grid">
+        <div class="content-card">
+            <h3>Inline Event Handling</h3>
+            <button onclick="inlineMessage()">Test Inline Event</button>
+            <p id="inlineOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>DOM Event Property</h3>
+            <button id="domPropertyBtn">Test DOM Event</button>
+            <p id="domOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>addEventListener()</h3>
+            <button id="listenerBtn">Trigger Event</button>
+            <p id="listenerOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>Programmatic Click</h3>
+            <button id="autoCartBtn">Auto Add to Cart</button>
+            <p id="autoOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>removeEventListener()</h3>
+            <button id="removeListenerBtn">Remove Event Listener</button>
+            <p id="removeOutput"></p>
+        </div>
+
+        <div class="content-card">
+            <h3>Custom Event</h3>
+            <button id="customEventBtn">Generate Custom Event</button>
+            <p id="customOutput"></p>
+        </div>
+    </div>
+</section>
+
+<!-- MODULE 5 -->
+<section id="popups">
+    <p class="eyebrow">MODULE 05</p>
+    <h2>JavaScript Popup Boxes</h2>
+
+    <div class="content-card">
+        <button id="alertBtn">Alert Box</button>
+        <button id="confirmBtn">Confirm Order</button>
+        <button id="promptBtn">Enter Customer Name</button>
+        <p id="popupOutput"></p>
+    </div>
+</section>
+
+<!-- FOOD MENU -->
+<section id="menu">
+    <p class="eyebrow">OUR SPECIAL MENU</p>
+    <h2>Explore Our Food Menu</h2>
+    <p>Freshly prepared favourites, made for every craving.</p>
+
+    <div class="food-grid">
+
+        <div class="food-card" data-name="Veg Fried Rice">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80" alt="Fried rice">
+            <div class="food-info">
+                <h3>Veg Fried Rice</h3>
+                <p>Delicious vegetable fried rice.</p>
+                <strong>₹80</strong>
+                <button class="add-cart-btn" data-name="Veg Fried Rice">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="food-card" data-name="Chicken Biryani">
+            <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2026/1/8/748ae481-646f-45b4-808e-f5deef169b68_663e29f7-23e3-4231-8e9a-dff625040745.jpg" alt="Chicken Biryani">
+            <div class="food-info">
+                <h3>Chicken Biryani</h3>
+                <p>Flavourful aromatic biryani.</p>
+                <strong>₹150</strong>
+                <button class="add-cart-btn" data-name="Chicken Biryani">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="food-card" data-name="Masala Dosa">
+            <img src="https://jaiindiankitchen.com/media/products/masala-dosa-jai-indian-kitchen.jpeg" alt="Masala Dosa">
+            <div class="food-info">
+                <h3>Masala Dosa</h3>
+                <p>Crispy dosa with tasty filling.</p>
+                <strong>₹60</strong>
+                <button class="add-cart-btn" data-name="Masala Dosa">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="food-card" data-name="Sandwich">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Sandwich">
+            <div class="food-info">
+                <h3>Sandwich</h3>
+                <p>Fresh and crunchy sandwich.</p>
+                <strong>₹50</strong>
+                <button class="add-cart-btn" data-name="Sandwich">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="food-card" data-name="Fresh Juice">
+            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=700&q=80" alt="Fresh juice">
+            <div class="food-info">
+                <h3>Fresh Juice</h3>
+                <p>Refreshing fruit juice.</p>
+                <strong>₹40</strong>
+                <button class="add-cart-btn" data-name="Fresh Juice">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 class="cart-heading">Your Shopping Cart</h2>
+
+    <div id="cartItems" class="content-card">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <div class="bill">
+        <h3>Order Summary</h3>
+        <p>Subtotal: ₹<span id="subtotal">0</span></p>
+        <p>GST (5%): ₹<span id="gstAmount">0</span></p>
+        <p>Discount (10%): ₹<span id="discountAmount">0</span></p>
+        <h2>Final Total: ₹<span id="finalTotal">0</span></h2>
+        <button id="checkoutBtn">Place Order</button>
+        <p id="orderOutput"></p>
     </div>
 
 </section>
 
-    <script src="script.js" defer></script>
+</main>
 
+<footer>
+    <h3>Campus Canteen</h3>
+    <p>Good food brings people together.</p>
+    <p>JavaScript Lab Task 03</p>
+</footer>
 
 </body>
 </html>
