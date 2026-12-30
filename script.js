@@ -242,3 +242,9 @@ VanillaTilt.init(document.querySelectorAll(".food-card"), {
     glare: true,
     "max-glare": 0.15
 });
+// AOS - Animate On Scroll
+AOS.init({
+    duration: 1000,
+    once: true,
+    offset: 100
+});
