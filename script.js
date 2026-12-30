@@ -76,7 +76,7 @@ addButtons.forEach(function (button) {
                 quantity: 1
             });
         }
-
+        console.log("Cart after adding:", cart);
         displayCart();
     });
 });
@@ -161,32 +161,6 @@ function calculateBill() {
     finalTotalElement.textContent = "₹" + finalTotal.toFixed(2);
 }
 
-// 10. Checkout
-checkoutBtn.addEventListener("click", function () {
-
-    const name = customerName.value.trim();
-
-    if (cart.length === 0) {
-        orderOutput.textContent = "Please add food items to your cart first.";
-        return;
-    }
-
-    if (name === "") {
-        orderOutput.textContent = "Please enter your name.";
-        return;
-    }
-
-    const orderTotal = finalTotalElement.textContent;
-
-    orderOutput.textContent =
-        "Thank you, " + name + "! Your order has been placed. Total: " + orderTotal;
-
-    cart = [];
-
-    customerName.value = "";
-
-    displayCart();
-});
 
 // 11. Initial cart display
 displayCart();
@@ -214,3 +188,50 @@ if (typingElement && typeof Typewriter !== "undefined") {
         .deleteAll()
         .start();
 }
+
+// 10. Checkout using SweetAlert2
+
+checkoutBtn.addEventListener("click", function () {
+
+    const name = customerName.value.trim();
+    console.log("Cart items:", cart);
+
+    if (cart.length === 0) {
+
+        Swal.fire({
+            icon: "warning",
+            title: "Your cart is empty!",
+            text: "Please add some food items first."
+        });
+
+        return;
+    }
+
+    if (name === "") {
+
+        Swal.fire({
+            icon: "warning",
+            title: "Name Required",
+            text: "Please enter your name before checkout."
+        });
+
+        return;
+    }
+
+    const orderTotal = finalTotalElement.textContent;
+
+    Swal.fire({
+        icon: "success",
+        title: "Order Placed Successfully!",
+        text: "Thank you, " + name + "! Your total is " + orderTotal,
+        confirmButtonText: "Great!"
+    });
+
+    orderOutput.textContent = "Order placed successfully!";
+
+    cart = [];
+
+    customerName.value = "";
+
+    displayCart();
+});
