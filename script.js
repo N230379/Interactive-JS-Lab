@@ -190,3 +190,27 @@ checkoutBtn.addEventListener("click", function () {
 
 // 11. Initial cart display
 displayCart();
+
+// ========================================
+// TYPEWRITER.JS LIBRARY
+// ========================================
+
+const typingElement = document.getElementById("heroTyping");
+
+if (typingElement && typeof Typewriter !== "undefined") {
+
+    const typewriter = new Typewriter(typingElement, {
+        loop: true,
+        delay: 75,
+        deleteSpeed: 40
+    });
+
+    typewriter
+        .typeString("Welcome to Campus Canteen!")
+        .pauseFor(1500)
+        .deleteAll()
+        .typeString("Fresh Food, Happy Moments!")
+        .pauseFor(1500)
+        .deleteAll()
+        .start();
+}
