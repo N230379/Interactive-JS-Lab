@@ -235,3 +235,10 @@ checkoutBtn.addEventListener("click", function () {
 
     displayCart();
 });
+// Vanilla Tilt.js - 3D effect for food cards
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+    max: 8,
+    speed: 400,
+    glare: true,
+    "max-glare": 0.15
+});
